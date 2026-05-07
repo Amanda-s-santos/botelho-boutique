@@ -1,0 +1,23 @@
+:root {
+  --vinho: #7a1e1e;
+  --vinho-escuro: #5a1414;
+  --dourado: #d4af7f;
+  --dourado-suave: #e6c79c;
+  --off-white: #f5efe6;
+  --bege: #d8cfc4;
+  --nude: #c2b6a8;
+  --marrom: #3b2a28;
+  --rose: #a06a6a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: var(--off-white);
+  color: var(--marrom);
+}
